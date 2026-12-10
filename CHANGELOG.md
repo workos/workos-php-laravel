@@ -1,5 +1,21 @@
 # Changelog
 
+## [10.0.0](https://github.com/workos/workos-php-laravel/compare/v9.0.0...v10.0.0) (2026-12-10)
+
+
+### ⚠ BREAKING CHANGES
+
+* require workos-php v10 ([#112](https://github.com/workos/workos-php-laravel/issues/112))
+
+### Features
+
+* require workos-php v10 ([#112](https://github.com/workos/workos-php-laravel/issues/112)) ([a218ab5](https://github.com/workos/workos-php-laravel/commit/a218ab52bcf2288fa634ccc72bbe8c03a8211aef))
+
+
+### Miscellaneous Chores
+
+* **deps:** update github-actions versions ([#110](https://github.com/workos/workos-php-laravel/issues/110)) ([37f62f3](https://github.com/workos/workos-php-laravel/commit/37f62f314c240637e0fbe0dae1cfddd345df16f0))
+
 ## [9.0.0](https://github.com/workos/workos-php-laravel/compare/v8.0.1...v9.0.0) (2026-11-03)
 
 
