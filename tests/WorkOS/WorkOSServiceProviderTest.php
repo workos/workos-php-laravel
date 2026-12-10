@@ -93,11 +93,12 @@ class WorkOSServiceProviderTest extends LaravelTestCase
         $this->assertInstanceOf(\WorkOS\Service\OrganizationDomains::class, $client->organizationDomains());
         $this->assertInstanceOf(\WorkOS\Service\OrganizationMembershipService::class, $client->organizationMembership());
         $this->assertInstanceOf(\WorkOS\Service\Organizations::class, $client->organizations());
+        $this->assertInstanceOf(\WorkOS\Service\OrganizationsIssuerTrusts::class, $client->organizationsIssuerTrusts());
         $this->assertInstanceOf(\WorkOS\Passwordless::class, $client->passwordless());
         $this->assertInstanceOf(\WorkOS\Service\Pipes::class, $client->pipes());
-        $this->assertInstanceOf(\WorkOS\Service\PipesProvider::class, $client->pipesProvider());
         $this->assertInstanceOf(\WorkOS\PKCEHelper::class, $client->pkce());
         $this->assertInstanceOf(\WorkOS\Service\PlatformTeams::class, $client->platformTeams());
+        $this->assertInstanceOf(\WorkOS\Service\ProtectedResources::class, $client->protectedResources());
         $this->assertInstanceOf(\WorkOS\Service\Radar::class, $client->radar());
         $this->assertInstanceOf(\WorkOS\SessionManager::class, $client->sessionManager());
         $this->assertInstanceOf(\WorkOS\Service\SSO::class, $client->sso());
