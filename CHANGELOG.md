@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.0.1](https://github.com/workos/workos-php-laravel/compare/v10.0.0...v10.0.1) (2026-12-18)
+
+
+### Miscellaneous Chores
+
+* **deps:** update github-actions versions ([#113](https://github.com/workos/workos-php-laravel/issues/113)) ([55b12e0](https://github.com/workos/workos-php-laravel/commit/55b12e0cb95f5e8a2663caab7b86f33cb0da867a))
+
 ## [10.0.0](https://github.com/workos/workos-php-laravel/compare/v9.0.0...v10.0.0) (2026-12-10)
 
 
